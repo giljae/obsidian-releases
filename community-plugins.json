@@ -79714,5 +79714,12 @@
     "author": "Leo_Messi07",
     "description": "Turn video links into cover cards in Markdown and Canvas, play videos inside Obsidian, parse videos with yt-dlp from the card corner, and auto-generate covers from pasted links. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "like6666666666/video-cards"
+  },
+  {
+    "id": "cloudflare-r2-sync",
+    "name": "Cloudflare R2 Vault Sync",
+    "author": "Giljae Joo",
+    "description": "Sync your vault across desktop and mobile through a private Cloudflare R2 bucket you choose.",
+    "repo": "giljae/obsidian-cloudflare-r2sync"
   }
 ]
